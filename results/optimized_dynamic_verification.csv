@@ -1,0 +1,5 @@
+policy,accuracy,prediction_mismatches,routing_mismatches
+Original Confidence,63.66000175476074,0,0
+Original MLP,63.58000040054321,0,0
+Lightweight Confidence,63.520002365112305,0,0
+Lightweight MLP,63.62000107765198,0,0

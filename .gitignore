@@ -8,16 +8,22 @@ venv/
 # Jupyter
 .ipynb_checkpoints/
 
-# Model checkpoints
+# Model checkpoints and cached features
+checkpoints/
 *.pt
 *.pth
 *.ckpt
 
 # Datasets
-data/
+data/*
 datasets/
 cifar-100-python/
 *.tar.gz
+
+# Preserve independent dataset metadata
+!data/independent_coco/
+data/independent_coco/*
+!data/independent_coco/sample_manifest.csv
 
 # Temporary files
 *.log

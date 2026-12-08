@@ -1,0 +1,15 @@
+{
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "pytorch_version": "2.14.1+cu130",
+    "threads": 2,
+    "batch_size": 1,
+    "samples": 200,
+    "repeats": 3,
+    "thresholds": {
+        "Original Confidence": 0.6,
+        "Original MLP": 0.78,
+        "Lightweight Confidence": 0.64,
+        "Lightweight MLP": 0.79
+    }
+}

@@ -1,0 +1,9 @@
+category,validation_index,true_class,predicted_class,selected_exit
+Correct at Exit 1,3992,skyscraper,skyscraper,1
+Correct at Exit 1,3395,skyscraper,skyscraper,1
+Correct at Exit 2,4416,orange,orange,2
+Correct at Exit 2,2534,hamster,hamster,2
+Rescued by Final Exit,70,pickup_truck,pickup_truck,3
+Rescued by Final Exit,3778,television,television,3
+Premature Wrong Exit,2458,cloud,sea,1
+Premature Wrong Exit,854,rabbit,mouse,2

@@ -1,0 +1,37 @@
+class,policy,cifar_accuracy,coco_accuracy
+bicycle,Custom CNN Full-depth,80.0,60.0
+bicycle,Lightweight Confidence,81.0,56.00000000000001
+bicycle,Lightweight MLP,81.0,60.0
+bus,Custom CNN Full-depth,59.0,60.0
+bus,Lightweight Confidence,52.0,48.0
+bus,Lightweight MLP,53.0,48.0
+train,Custom CNN Full-depth,82.0,56.00000000000001
+train,Lightweight Confidence,81.0,52.0
+train,Lightweight MLP,82.0,52.0
+motorcycle,Custom CNN Full-depth,87.0,36.0
+motorcycle,Lightweight Confidence,82.0,36.0
+motorcycle,Lightweight MLP,81.0,36.0
+bottle,Custom CNN Full-depth,76.0,0.0
+bottle,Lightweight Confidence,72.0,0.0
+bottle,Lightweight MLP,73.0,0.0
+cup,Custom CNN Full-depth,77.0,16.0
+cup,Lightweight Confidence,73.0,16.0
+cup,Lightweight MLP,75.0,16.0
+bowl,Custom CNN Full-depth,50.0,40.0
+bowl,Lightweight Confidence,46.0,40.0
+bowl,Lightweight MLP,46.0,40.0
+chair,Custom CNN Full-depth,80.0,8.0
+chair,Lightweight Confidence,79.0,12.0
+chair,Lightweight MLP,80.0,12.0
+couch,Custom CNN Full-depth,54.0,36.0
+couch,Lightweight Confidence,47.0,32.0
+couch,Lightweight MLP,47.0,32.0
+clock,Custom CNN Full-depth,59.0,64.0
+clock,Lightweight Confidence,60.0,76.0
+clock,Lightweight MLP,60.0,76.0
+bed,Custom CNN Full-depth,64.0,4.0
+bed,Lightweight Confidence,60.0,4.0
+bed,Lightweight MLP,61.0,4.0
+keyboard,Custom CNN Full-depth,69.0,48.0
+keyboard,Lightweight Confidence,62.0,44.0
+keyboard,Lightweight MLP,62.0,44.0

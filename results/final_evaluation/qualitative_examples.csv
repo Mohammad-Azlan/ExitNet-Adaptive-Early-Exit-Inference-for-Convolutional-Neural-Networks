@@ -1,0 +1,9 @@
+category,sample_id,ground_truth,full_depth_prediction,dynamic_prediction,exit,category_population
+Successful early exit,2326,whale,whale,whale,2,3551
+Successful early exit,3017,train,train,train,2,3551
+Introduced error,6173,cup,cup,lamp,2,322
+Introduced error,3815,couch,couch,keyboard,1,322
+Rescued error,6340,keyboard,baby,keyboard,2,119
+Rescued error,6982,kangaroo,crocodile,kangaroo,2,119
+Both incorrect,4199,shark,bowl,bowl,2,3341
+Both incorrect,3852,beaver,otter,otter,3,3341

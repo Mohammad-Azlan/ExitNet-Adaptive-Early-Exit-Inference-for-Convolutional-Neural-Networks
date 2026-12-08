@@ -1,0 +1,76 @@
+{
+    "seed": 42,
+    "selection_split": "CIFAR-100 validation",
+    "maximum_validation_accuracy_loss_pp": 2.0,
+    "training_samples": 45000,
+    "validation_samples": 5000,
+    "test_samples": 10000,
+    "policies": {
+        "Original Confidence": {
+            "threshold": 0.6,
+            "path_macs": {
+                "full_depth": 237275904,
+                "exit1": 107500224,
+                "exit2": 204240960,
+                "exit3": 279757632
+            },
+            "model_sha256": "35bec711e4d988c1468e38ff993fd012a6654b7cdfb6c03026d15d0d37a7d9cc",
+            "controller_sha256": null
+        },
+        "Original MLP": {
+            "threshold": 0.78,
+            "path_macs": {
+                "full_depth": 237275904,
+                "exit1": 107500224,
+                "exit2": 204240960,
+                "exit3": 279757632
+            },
+            "model_sha256": "35bec711e4d988c1468e38ff993fd012a6654b7cdfb6c03026d15d0d37a7d9cc",
+            "controller_sha256": "81062e5347134915500491667bc16aa85c283b56db1bd76483485921f818130c"
+        },
+        "Lightweight Confidence": {
+            "threshold": 0.64,
+            "path_macs": {
+                "full_depth": 237275904,
+                "exit1": 88625856,
+                "exit2": 166492224,
+                "exit3": 242008896
+            },
+            "model_sha256": "770eefbbb82d82eb50233e39d17dde8f26cef913fda88c11f8fcb1c927d214bb",
+            "controller_sha256": null
+        },
+        "Lightweight MLP": {
+            "threshold": 0.79,
+            "path_macs": {
+                "full_depth": 237275904,
+                "exit1": 88625856,
+                "exit2": 166492224,
+                "exit3": 242008896
+            },
+            "model_sha256": "770eefbbb82d82eb50233e39d17dde8f26cef913fda88c11f8fcb1c927d214bb",
+            "controller_sha256": "66b29349a3128ff8643bb384b9e2cd394659bf49c8bbd11e267c06d55140855a"
+        },
+        "ResNet Confidence": {
+            "threshold": 0.14,
+            "path_macs": {
+                "full_depth": 333154304,
+                "exit1": 106617088,
+                "exit2": 182127360,
+                "exit3": 333173504
+            },
+            "model_sha256": "23c1820eed437a2e6eadee073f24fe25c567b1e92fd69f4e49e9aea7f207b554",
+            "controller_sha256": null
+        },
+        "ResNet MLP": {
+            "threshold": 0.63,
+            "path_macs": {
+                "full_depth": 333154304,
+                "exit1": 106617088,
+                "exit2": 182127360,
+                "exit3": 333173504
+            },
+            "model_sha256": "23c1820eed437a2e6eadee073f24fe25c567b1e92fd69f4e49e9aea7f207b554",
+            "controller_sha256": "fcabda2672a7679dae31face3bbaae63516ec658e93b3bc62991d331afcca5af"
+        }
+    }
+}
